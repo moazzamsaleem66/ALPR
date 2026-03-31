@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ALPR</string>
+    <string name="alpr_status_initializing">Initializing camera...</string>
+    <string name="alpr_result_waiting">Waiting for plate...</string>
+    <string name="alpr_status_camera_permission_denied">Camera permission denied.</string>
+    <string name="alpr_status_analyzing">Analyzing frames...</string>
+    <string name="alpr_status_camera_failed">Camera failed: %1$s</string>
+    <string name="alpr_result_plate">Plate: %1$s (%2$.2f)</string>
+    <string name="alpr_result_raw">Raw: %1$s (%2$.2f)</string>
+    <string name="alpr_result_no_plate">No readable plate</string>
+    <string name="alpr_result_meta_waiting">Color: - | Type: - | Country: -</string>
+    <string name="alpr_result_meta">Color: %1$s | Type: %2$s | Country: %3$s</string>
+    <string name="alpr_result_variants">Variants: %1$s</string>
+    <string name="alpr_status_detector_mode">Analyzing frames... %1$s</string>
+</resources>
