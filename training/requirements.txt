@@ -1,0 +1,7 @@
+# Python 3.11 recommended (TFLite export tooling lags behind the newest Python).
+ultralytics>=8.3
+opencv-python
+numpy
+pillow
+# Only needed by scripts/export_tflite.py (see README if the macOS install fails):
+tensorflow>=2.16
